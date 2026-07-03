@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Ahmed Reza
+Engineering Science Student @ TUHH | Systems & AI Developer
 
-<!--
-**ahmedrezaDe/ahmedrezaDe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build high-performance data pipelines and automated systems. My goal is to bridge the gap between physical engineering principles and scalable software architecture.
 
-Here are some ideas to get you started:
+🛠 My Main Stack
+Python: Data Engineering, ML Pipelines (Scikit-Learn), FastAPI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Rust: Systems Programming, Desktop DAEMONs (Tauri)
+
+Data: PostgreSQL, TimescaleDB, SQLite
+
+Infrastructure: Docker, ETL Pipeline Design
+
+🚀 Featured Projects
+Nexus Metric Core: An industrial telemetry engine with ML-based anomaly detection.
+
+Odyssey AI: Autonomous workflow orchestration for career-cycle data.
+
+Tower Hunter: A performance-oriented productivity daemon written in Rust.
