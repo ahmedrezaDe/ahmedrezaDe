@@ -36,8 +36,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Rebuild images (the build number in the header follows the month)
-        run: python scripts/build_assets.py
+      - name: Rebuild images when the month changes or the design files changed
+        run: |
+          month="$(date -u +%Y.%m)"
+          if [ "${{ github.event_name }}" = "push" ] || [ "$(cat assets/BUILD 2>/dev/null)" != "$month" ]; then
+            python scripts/build_assets.py --build "$month"
+          else
+            echo "Header is current ($month)"
+          fi
 
       - name: Commit if anything changed
         run: |

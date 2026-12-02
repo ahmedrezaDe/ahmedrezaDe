@@ -219,4 +219,5 @@ if __name__ == "__main__":
     ASSETS.mkdir(exist_ok=True)
     build_header(args.build)
     build_chilehaus()
+    (ASSETS / "BUILD").write_text(args.build + "\n")
     print("built assets for build", args.build)
