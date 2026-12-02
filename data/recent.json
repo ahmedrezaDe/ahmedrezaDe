@@ -1,0 +1,7 @@
+[
+  {"repo": "market-pulse", "title": "README: real FRED backtest section with chart", "url": "https://github.com/ahmedrezaDe/market-pulse/commit/9e6cdfb797087e7182d930af8af31fdc000fc2aa", "date": "2026-12-02T11:14:11Z"},
+  {"repo": "market-intel-briefs", "title": "Handle real annual-report PDFs; add real Danfoss + Parker example", "url": "https://github.com/ahmedrezaDe/market-intel-briefs/commit/320d39d592ef209b3a9b6242bfc9809214b4c9ef", "date": "2026-12-02T10:52:36Z"},
+  {"repo": "hamburg-port-watch", "title": "Add AIS collector, scheduler and dashboard", "url": "https://github.com/ahmedrezaDe/hamburg-port-watch/commit/2e5a3a69cfe1629676a215a6be15dadf5d88b28b", "date": "2026-11-29T23:53:24Z"},
+  {"repo": "turbofan-rul", "title": "Add live demo link", "url": "https://github.com/ahmedrezaDe/turbofan-rul/commit/8584cf73d8204d5a369a3313c04ad98e175269e0", "date": "2026-11-29T00:00:00Z"},
+  {"repo": "pixel-portfolio-pro", "title": "Fix thermal-ai-lab peak temperatures to match results CSVs (37.9 / 43.9 °C)", "url": "https://github.com/ahmedrezaDe/pixel-portfolio-pro/commit/0d255c64e99c4fa13bd7c612e44a3abb57c86d34", "date": "2026-11-20T07:26:32Z"}
+]
