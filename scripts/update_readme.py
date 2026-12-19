@@ -7,6 +7,7 @@ Run by .github/workflows/refresh-profile.yml. Locally: GITHUB_TOKEN=... python s
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from datetime import datetime
 from pathlib import Path
@@ -38,7 +39,12 @@ def latest_commits():
     for repo in repos:
         if repo["private"] or repo["fork"] or repo["archived"] or repo["name"] in SKIP_REPOS:
             continue
-        commits = api(f"/repos/{USER}/{repo['name']}/commits?per_page=50")
+        try:
+            commits = api(f"/repos/{USER}/{repo['name']}/commits?per_page=50")
+        except urllib.error.HTTPError as e:
+            # 409 = the repo has no commits yet; skip it (and any other repo GitHub refuses) instead of failing
+            print(f"skipping {repo['name']}: HTTP {e.code}")
+            continue
         for c in commits:
             title = c["commit"]["message"].splitlines()[0].strip()
             who = f'{c["commit"]["author"]["name"]} {(c.get("author") or {}).get("login", "")}'
