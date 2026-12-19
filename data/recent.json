@@ -1,32 +1,32 @@
 [
  {
-  "repo": "market-pulse",
-  "title": "README: real FRED backtest section with chart",
-  "url": "https://github.com/ahmedrezaDe/market-pulse/commit/9e6cdfb797087e7182d930af8af31fdc000fc2aa",
-  "date": "2026-12-02T11:14:11Z"
+  "repo": "nexus-os",
+  "title": "Add MIT license",
+  "url": "https://github.com/ahmedrezaDe/nexus-os/commit/3e0bbe401eb27f17915a4da0a251b97a668dec38",
+  "date": "2026-12-05T11:14:42Z"
  },
  {
-  "repo": "market-intel-briefs",
-  "title": "Handle real annual-report PDFs; add real Danfoss + Parker example",
-  "url": "https://github.com/ahmedrezaDe/market-intel-briefs/commit/320d39d592ef209b3a9b6242bfc9809214b4c9ef",
-  "date": "2026-12-02T10:52:36Z"
+  "repo": "nexus-metric-core",
+  "title": "Pulse: Slack setup guide, Docker run, README demo (#2)",
+  "url": "https://github.com/ahmedrezaDe/nexus-metric-core/commit/19a898c2f696b642a0bd6d81b730548d9edbe27f",
+  "date": "2026-12-05T11:14:38Z"
  },
  {
-  "repo": "hamburg-port-watch",
-  "title": "Add AIS collector, scheduler and dashboard",
-  "url": "https://github.com/ahmedrezaDe/hamburg-port-watch/commit/2e5a3a69cfe1629676a215a6be15dadf5d88b28b",
-  "date": "2026-11-29T23:53:24Z"
+  "repo": "cited",
+  "title": "Add live link to README",
+  "url": "https://github.com/ahmedrezaDe/cited/commit/50874035aa8fa9036db1fba0656e5d7b42154874",
+  "date": "2026-12-05T05:37:16Z"
  },
  {
-  "repo": "turbofan-rul",
-  "title": "Add live demo link",
-  "url": "https://github.com/ahmedrezaDe/turbofan-rul/commit/8584cf73d8204d5a369a3313c04ad98e175269e0",
-  "date": "2026-11-29T22:38:00Z"
+  "repo": "pbip-doctor",
+  "title": "README: add live link",
+  "url": "https://github.com/ahmedrezaDe/pbip-doctor/commit/241cba549fa94024f992df1f37a53395e3e79e1c",
+  "date": "2026-12-04T23:27:03Z"
  },
  {
-  "repo": "pixel-portfolio-pro",
-  "title": "Fix thermal-ai-lab peak temperatures to match results CSVs (37.9 / 43.9 °C)",
-  "url": "https://github.com/ahmedrezaDe/pixel-portfolio-pro/commit/0d255c64e99c4fa13bd7c612e44a3abb57c86d34",
-  "date": "2026-11-20T07:26:32Z"
+  "repo": "rechnungsradar",
+  "title": "README: add live demo link",
+  "url": "https://github.com/ahmedrezaDe/rechnungsradar/commit/368a1560e059c0e9e305f9bfe3311ecde438217a",
+  "date": "2026-12-04T23:02:50Z"
  }
 ]

@@ -97,11 +97,11 @@ An AI career workspace for CV critique, interview practice and outreach drafts.
 <td valign="top">
 
 <!-- recently-shipped:start -->
-- [README: real FRED backtest section with chart](https://github.com/ahmedrezaDe/market-pulse/commit/9e6cdfb797087e7182d930af8af31fdc000fc2aa)<br><sub>market-pulse · 02 Dec 2026</sub>
-- [Handle real annual-report PDFs; add real Danfoss + Parker example](https://github.com/ahmedrezaDe/market-intel-briefs/commit/320d39d592ef209b3a9b6242bfc9809214b4c9ef)<br><sub>market-intel-briefs · 02 Dec 2026</sub>
-- [Add AIS collector, scheduler and dashboard](https://github.com/ahmedrezaDe/hamburg-port-watch/commit/2e5a3a69cfe1629676a215a6be15dadf5d88b28b)<br><sub>hamburg-port-watch · 29 Nov 2026</sub>
-- [Add live demo link](https://github.com/ahmedrezaDe/turbofan-rul/commit/8584cf73d8204d5a369a3313c04ad98e175269e0)<br><sub>turbofan-rul · 29 Nov 2026</sub>
-- [Fix thermal-ai-lab peak temperatures to match results CSVs (37.9 /...](https://github.com/ahmedrezaDe/pixel-portfolio-pro/commit/0d255c64e99c4fa13bd7c612e44a3abb57c86d34)<br><sub>pixel-portfolio-pro · 20 Nov 2026</sub>
+- [Add MIT license](https://github.com/ahmedrezaDe/nexus-os/commit/3e0bbe401eb27f17915a4da0a251b97a668dec38)<br><sub>nexus-os · 05 Dec 2026</sub>
+- [Pulse: Slack setup guide, Docker run, README demo (#2)](https://github.com/ahmedrezaDe/nexus-metric-core/commit/19a898c2f696b642a0bd6d81b730548d9edbe27f)<br><sub>nexus-metric-core · 05 Dec 2026</sub>
+- [Add live link to README](https://github.com/ahmedrezaDe/cited/commit/50874035aa8fa9036db1fba0656e5d7b42154874)<br><sub>cited · 05 Dec 2026</sub>
+- [README: add live link](https://github.com/ahmedrezaDe/pbip-doctor/commit/241cba549fa94024f992df1f37a53395e3e79e1c)<br><sub>pbip-doctor · 04 Dec 2026</sub>
+- [README: add live demo link](https://github.com/ahmedrezaDe/rechnungsradar/commit/368a1560e059c0e9e305f9bfe3311ecde438217a)<br><sub>rechnungsradar · 04 Dec 2026</sub>
 <!-- recently-shipped:end -->
 
 *Updated daily by a GitHub Action.*
